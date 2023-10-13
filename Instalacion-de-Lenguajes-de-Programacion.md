@@ -1,4 +1,10 @@
-# Instalación de JAVA y Python
+<p align="center">
+
+<h1 align="center">Instalación de Java y Python</h1>
+
+</p>
+
+
 ***
 
 ## 1. Instalación de Lenguaje Java
