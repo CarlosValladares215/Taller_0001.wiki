@@ -34,8 +34,13 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 
 <br>
 
-**Paso 2:** Una vez ingresado en la pagina de descargas buscamos nuestro tipo de archivo que necesitamos de acuerdo a nuestro sistema operativo, en este caso se optara por la opción de ["Apache-NetBeans-19-bin-windows-x64.exe"](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) debido a que es el que mas me conviene usar
+**Paso 2:** Una vez ingresado en la pagina de descargas buscamos nuestro tipo de archivo que necesitamos de acuerdo a nuestro sistema operativo, en este caso se optara por la opción de ["Apache-NetBeans-19-bin-windows-x64.exe"](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) debido a que es el que mas me conviene usar.
 ![Selección de los tipos de instalación deseados por el usuario](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Instaladores.png)
+
+<br>
+
+**Paso 3:** Ahora que estamos dentro de la pagina, NetBeans nos mostrara diferentes opciones de descarga, para lo cual nosotros seleccionaremos la primera opción de descarga que nos muestra esta web.
+![La primera opción de descarga es la mas recomendada](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Descargar.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
 ### > Instalación de SublimeText
