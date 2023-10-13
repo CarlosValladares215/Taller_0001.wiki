@@ -1,7 +1,7 @@
 <p align="center">
 
-<h1 align="center"><span style='color:red'>Instalación de Java y Python</span></h1>
-<h1 style="color:black;text-align:center;">This is a header</h1>
+<h1 align="center">Instalación de Java y Python</h1>
+
 
 </p>
 
@@ -10,9 +10,32 @@
 
 ## 1. Instalación de Lenguaje Java
 ### > Instalación de Java
+**Para instalar el lenguaje de programación "java" se seguirán los siguientes pasos.** <br>
+**Paso 1:** Ingresamos a la pagina oficial de [java](https://www.oracle.com/java/technologies/downloads/) para visualizar las descargas, luego descargamos el instalador de Java en la versión correspondiente a nuestro sistema operativo, en este caso se optara por la versión JDK 7 de Java para el sistema operativo "Windows" en formato de ejecutable (.exe).
+![Opciones para instalar el JDK](https://github.com/CarlosValladares215/Taller_0001/blob/main/JDK_Instalacion.png)
+ 
+<br>
+
+**Paso 2:** Luego de haberse descargado el instalador procedemos a ejecutarlo, antes de que el instalador se ejecute nos saldrá un aviso del sistema preguntándonos si deseamos que el archivo haga cambios en nuestra computadora y presionamos en la opción "si", luego de que se abra el instalador procederemos a dar clic en la opción "next", fijandonos en la ubicacion en la que el software se instalara, porque nos evitara volver a buscar su ubicación a la hora de necesitarla, hacemos clic en "next".
+![Ubicación del  JDK en nuestro dispositivo](https://github.com/CarlosValladares215/Taller_0001/blob/main/Instalador_JDK.png)
+
+<br>
+
+**Paso 3:** Para finalizar con el proceso de instalación del JDK simplemente esperaremos a que se descarguen los archivos del software y una vez finalizada la instalación hacemos clic en "Close" para cerrar el instalador.
+![Finalización de la instalación del JDK](https://github.com/CarlosValladares215/Taller_0001/blob/main/JDK_Close.png)
 ### > Instalación de NetBeans
 ***
+El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 
+<br>
+
+**Paso 1:** Para instalar Apache NetBeans 19, deberemos ingresar a su [pagina principal](https://netbeans.apache.org/) y seleccionar en la opción ["download".](https://netbeans.apache.org/download/nb19/)
+![Pagina de Inicio de NetBeans en la que deberemos presionar en el botón de "Download"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Download_NetBeans.png)
+
+<br>
+
+**Paso 2:** Una vez ingresado en la pagina de descargas buscamos nuestro tipo de archivo que necesitamos de acuerdo a nuestro sistema operativo, en este caso se optara por la opción de ["Apache-NetBeans-19-bin-windows-x64.exe"](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) debido a que es el que mas me conviene usar
+![Selección de los tipos de instalación deseados por el usuario](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Instaladores.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
 ### > Instalación de SublimeText
