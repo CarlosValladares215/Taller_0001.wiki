@@ -1,6 +1,7 @@
 <p align="center">
 
-<h1 align="center">Instalación de Java y Python</h1>
+<h1 align="center"><span style='color:red'>Instalación de Java y Python</span></h1>
+<h1 style="color:black;text-align:center;">This is a header</h1>
 
 </p>
 
