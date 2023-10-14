@@ -63,4 +63,21 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 ![Proceso de instalación culminado al darle clic en "Finish"](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_FinalVerdadero.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
+**Para instalar el lenguaje de programación Python es necesario seguir los siguientes pasos**
+
+<br>
+
+** Paso 1:** Ingresamos a la pagina web de [descargas](https://www.python.org/downloads/) para la instalación del software, y le damos clic en el botón llamado "Download Python 3.12.0" debido a que la pagina web te ofrece la versión mas nueva de Python según tu sistema operativo, en caso de requerirse otra versión del software seleccionamos las opciones de acuerdo a nuestro sistema operativo y buscamos la necesitada, para finalmente darle clic en "Guardar".
+![Seleccionar el modo de descarga deseado por el usuario](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso1.png)
+
+<br>
+
+**Paso 2:** Ejecutamos el instalador de Python y una vez este abierto seleccionaremos las dos casillas disponibles en la ventana, para luego teniendo en cuenta la localización que ocupara lenguaje de programación hacemos clic en "Install now" y cuando salga la ventana de "control de cuentas de usuario" le daremos clic en "si"
+![Proceso de Instalación del lenguaje Python](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso2.png)
+
+<br>
+
+**Paso 3** Finalmente daremos clic en "Close" cuando la instalación haya finalizado.
+![Cerramos el instalador con el botón "Close"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso3.png)
+
 ### > Instalación de SublimeText
