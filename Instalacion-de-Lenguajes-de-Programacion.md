@@ -96,7 +96,7 @@
 ![Finalización del proceso de instalación de SublimeText](https://github.com/CarlosValladares215/Taller_0001/blob/main/Sublime_Paso3.png)
 
 ***
-## Fuentes de información:
+# Fuentes de información:
 **1. Fuentes de Información 1:** Información proporcionada por el Ing. René Rolando Elizalde Solano
 
 **2. Fuentes de Información 2:** [¿Cómo instalar SublimeText en 2023?](https://www.youtube.com/watch?v=7YN4M2yjvvY)
