@@ -67,7 +67,7 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 
 <br>
 
-** Paso 1:** Ingresamos a la pagina web de [descargas](https://www.python.org/downloads/) para la instalación del software, y le damos clic en el botón llamado "Download Python 3.12.0" debido a que la pagina web te ofrece la versión mas nueva de Python según tu sistema operativo, en caso de requerirse otra versión del software seleccionamos las opciones de acuerdo a nuestro sistema operativo y buscamos la necesitada, para finalmente darle clic en "Guardar".
+**Paso 1:** Ingresamos a la pagina web de [descargas](https://www.python.org/downloads/) para la instalación del software, y le damos clic en el botón llamado "Download Python 3.12.0" debido a que la pagina web te ofrece la versión mas nueva de Python según tu sistema operativo, en caso de requerirse otra versión del software seleccionamos las opciones de acuerdo a nuestro sistema operativo y buscamos la necesitada, para finalmente darle clic en "Guardar".
 ![Seleccionar el modo de descarga deseado por el usuario](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso1.png)
 
 <br>
