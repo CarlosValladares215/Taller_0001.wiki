@@ -1,10 +1,8 @@
 <p align="center">
 
-<h1 align="center">Instalación de Java y Python</h1>
-
+<h1 align="center" style="color:red;">Instalación de Java y Python</h1>
 
 </p>
-
 
 ***
 
