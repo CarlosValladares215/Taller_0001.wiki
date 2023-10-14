@@ -25,9 +25,7 @@
 ![Finalización de la instalación del JDK](https://github.com/CarlosValladares215/Taller_0001/blob/main/JDK_Close.png)
 ### > Instalación de NetBeans
 ***
-El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
-
-<br>
+El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma: <br>
 
 **Paso 1:** Para instalar Apache NetBeans 19, deberemos ingresar a su [pagina principal](https://netbeans.apache.org/) y seleccionar en la opción ["download".](https://netbeans.apache.org/download/nb19/)
 ![Pagina de Inicio de NetBeans en la que deberemos presionar en el botón de "Download"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Download_NetBeans.png)
@@ -63,10 +61,7 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 ![Proceso de instalación culminado al darle clic en "Finish"](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_FinalVerdadero.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
-**Para instalar el lenguaje de programación Python es necesario seguir los siguientes pasos**
-
-<br>
-
+**Para instalar el lenguaje de programación Python es necesario seguir los siguientes pasos:** <br>
 **Paso 1:** Ingresamos a la pagina web de [descargas](https://www.python.org/downloads/) para la instalación del software, y le damos clic en el botón llamado "Download Python 3.12.0" debido a que la pagina web te ofrece la versión mas nueva de Python según tu sistema operativo, en caso de requerirse otra versión del software seleccionamos las opciones de acuerdo a nuestro sistema operativo y buscamos la necesitada, para finalmente darle clic en "Guardar".
 ![Seleccionar el modo de descarga deseado por el usuario](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso1.png)
 
@@ -81,9 +76,7 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 ![Cerramos el instalador con el botón "Close"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso3.png)
 
 ### > Instalación de SublimeText
-
-<br>
-
+SublimeText es un editor de texto y editor de código fuente, para instalarlo es necesario seguir con estos pasos: <br>
 **Paso 1:** Primero abriremos el enlace de [descargas](https://www.sublimetext.com/3) de SublimeText, luego buscaremos el instalador para nuestro respectivo sistema operativo y le daremos clic al instalador requerido, en este caso se instalara su versión Windows de 64bits (.exe).
 ![Descargamos el Instalador requerido](https://github.com/CarlosValladares215/Taller_0001/blob/main/Sublime_Paso1.png)
 
