@@ -59,8 +59,6 @@
 **Paso 7:** Finalmente para terminar con este proceso de instalación tan solo bastara con darle clic en el botón de "Finish" para cerrar el instalador.
 ![Proceso de instalación culminado al darle clic en "Finish"](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_FinalVerdadero.png)
 
-***
-
 ## 2. Instalación de Lenguaje Python
 
 ### > Instalación  de Python
