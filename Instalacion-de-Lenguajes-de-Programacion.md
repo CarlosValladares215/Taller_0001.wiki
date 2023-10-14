@@ -24,8 +24,8 @@
 **Paso 3:** Para finalizar con el proceso de instalación del JDK simplemente esperaremos a que se descarguen los archivos del software y una vez finalizada la instalación hacemos clic en "Close" para cerrar el instalador.
 ![Finalización de la instalación del JDK](https://github.com/CarlosValladares215/Taller_0001/blob/main/JDK_Close.png)
 ### > Instalación de NetBeans
-***
 **El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:** <br>
+
 **Paso 1:** Para instalar Apache NetBeans 19, deberemos ingresar a su [pagina principal](https://netbeans.apache.org/) y seleccionar en la opción ["download".](https://netbeans.apache.org/download/nb19/)
 ![Pagina de Inicio de NetBeans en la que deberemos presionar en el botón de "Download"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Download_NetBeans.png)
 
