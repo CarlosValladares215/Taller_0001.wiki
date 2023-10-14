@@ -41,6 +41,21 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 
 **Paso 3:** Ahora que estamos dentro de la pagina, NetBeans nos mostrara diferentes opciones de descarga, para lo cual nosotros seleccionaremos la primera opción de descarga que nos muestra esta web.
 ![La primera opción de descarga es la mas recomendada](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Descargar.png)
+
+<br>
+
+**Paso 4:** Si el control de cuentas de usuario esta activado deberemos dar clic en "Si" para empezar el proceso de instalación, una vez el instalador se haya iniciado daremos clic en la opción "next" y seleccionamos la opción "aceptar términos y condiciones" para darle clic una vez mas al botón de "next".
+![Aceptar Terminos y Condiciones de NetBeans](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Terminos.png)
+
+<br>
+
+**Paso 5:** Es importante recalcar que automáticamente el instalador detectara el lugar de instalación del JDK, pero en caso de no hacerlo tendrás que dar clic en "Browse..." y buscar por ti mismo la ubicación de la carpeta JDK, luego de eso daremos clic en "next".
+![Buscar la ubicación del JDK y dar clic en "next" una vez se haya encontrado la ubicación](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_JDK.png)
+
+<br>
+
+**Paso 6:** Esta vez estará todo terminado al darle clic en la opción de "Install".
+![Dar clic en Finalizar para acabar con el proceso](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Fin.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
 ### > Instalación de SublimeText
