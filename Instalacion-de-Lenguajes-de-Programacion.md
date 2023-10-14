@@ -81,3 +81,18 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 ![Cerramos el instalador con el botón "Close"](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso3.png)
 
 ### > Instalación de SublimeText
+
+<br>
+
+**Paso 1:** Primero abriremos el enlace de [descargas](https://www.sublimetext.com/3) de SublimeText, luego buscaremos el instalador para nuestro respectivo sistema operativo y le daremos clic al instalador requerido, en este caso se instalara su versión Windows de 64bits (.exe).
+![Descargamos el Instalador requerido](https://github.com/CarlosValladares215/Taller_0001/blob/main/Sublime_Paso1.png)
+
+<br>
+
+**Paso 2:** Abrimos el instalador de SublimeText y si nos sale la ventana de "Control de cuentas de usuario" le daremos clic en si, una vez terminado ese proceso el instalador se ejecutara dándonos la posibilidad de guardar sus archivos en la dirección deseada, para eso presionamos el botón de "Browse" y lo guardamos en el lugar deseado, luego de haber terminado de ubicar los archivos daremos clic en "next".
+![Ubicamos los archivos de SublimeText en el lugar indicado](https://github.com/CarlosValladares215/Taller_0001/blob/main/Sublime_Paso2.png)
+
+<br>
+
+**Paso 3** Una vez mas le daremos clic en "Next", luego en "Install" y finalmente en "Finish", luego de esto el instalador se cerrara concluyendo con el proceso de instalación de SublimeText.
+![Finalización del proceso de instalación de SublimeText](https://github.com/CarlosValladares215/Taller_0001/blob/main/Sublime_Paso3.png)
