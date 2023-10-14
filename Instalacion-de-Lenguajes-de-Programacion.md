@@ -54,8 +54,13 @@ El entorno de desarrollo integrado "NetBeans" se descarga de la siguiente forma:
 
 <br>
 
-**Paso 6:** Esta vez estará todo terminado al darle clic en la opción de "Install".
+**Paso 6:** Esta vez le daremos clic en la opción de "Install" para instalar todos sus archivos.
 ![Dar clic en Finalizar para acabar con el proceso](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_Fin.png)
+
+<br>
+
+**Paso 7:** Finalmente para terminar con este proceso de instalación tan solo bastara con darle clic en el botón de "Finish" para cerrar el instalador.
+![Proceso de instalación culminado al darle clic en "Finish"](https://github.com/CarlosValladares215/Taller_0001/blob/main/NetBeans_FinalVerdadero.png)
 ## 2. Instalación de Lenguaje Python
 ### > Instalación  de Python
 ### > Instalación de SublimeText
