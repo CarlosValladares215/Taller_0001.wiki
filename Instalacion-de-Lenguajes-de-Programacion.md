@@ -71,7 +71,7 @@
 
 <br>
 
-**Paso 2:** Ejecutamos el instalador de Python y una vez este abierto seleccionaremos las dos casillas disponibles en la ventana, para luego teniendo en cuenta la localización que ocupara lenguaje de programación hacemos clic en "Install now" y cuando salga la ventana de "control de cuentas de usuario" le daremos clic en "si"
+**Paso 2:** Ejecutamos el instalador de Python y una vez este abierto seleccionaremos las dos casillas disponibles en la ventana, para luego teniendo en cuenta la localización que ocupara lenguaje de programación hacemos clic en "Install now" y cuando salga la ventana de "control de cuentas de usuario" le daremos clic en "si".
 ![Proceso de Instalación del lenguaje Python](https://github.com/CarlosValladares215/Taller_0001/blob/main/Python_Paso2.png)
 
 <br>
